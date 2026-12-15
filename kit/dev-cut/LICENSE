@@ -1,0 +1,21 @@
+Silence Cut — สัญญาอนุญาตใช้งาน / License
+Copyright (c) 2026 DEV PATIPAN. สงวนลิขสิทธิ์ทุกประการ / All rights reserved.
+
+ภาษาไทย
+-------
+ซอฟต์แวร์นี้อยู่ระหว่างการพัฒนา ยังไม่ใช่รุ่นสมบูรณ์
+ห้ามแจกจ่าย เผยแพร่ ขายต่อ หรือส่งต่อให้ผู้อื่น ไม่ว่าทั้งหมดหรือบางส่วน
+ลิขสิทธิ์เป็นของ DEV PATIPAN
+
+ซอฟต์แวร์ให้ "ตามสภาพ" ไม่มีการรับประกันใด ๆ ผู้พัฒนาไม่รับผิดชอบความเสียหายจากการใช้งาน
+ส่วนประกอบโอเพนซอร์สที่เรียกใช้อยู่ภายใต้สัญญาอนุญาตของแต่ละโครงการ ดู THIRD_PARTY.md
+
+English
+-------
+This software is under active development and is not a finished release.
+Redistribution, publication, resale or passing it on to anyone else is not permitted,
+in whole or in part. Copyright belongs to DEV PATIPAN.
+
+Provided "as is" with no warranty of any kind; the developer accepts no liability for any
+damage arising from its use. Bundled open source components remain under their own licences
+— see THIRD_PARTY.md.

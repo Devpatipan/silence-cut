@@ -1,0 +1,11 @@
+# ไฟล์ที่ build ขึ้นเพื่อแนบ Release ไม่ต้องเก็บในประวัติ
+# release artifact, uploaded to Releases rather than versioned here
+silence-cut-v*.zip
+
+# ของที่ตัวติดตั้งสร้างเองตอนใช้งาน / created by the installer at run time
+kit/install-log.txt
+kit/panel/devcut-path.txt
+kit/dev-cut/.venv/
+kit/dev-cut/models/
+__pycache__/
+*.pyc

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Dev only: exposes Chrome DevTools for the panel at http://localhost:8088 -->
+<ExtensionList>
+  <Extension Id="com.devcut.silencecut.panel">
+    <HostList>
+      <Host Name="PPRO" Port="8088"/>
+    </HostList>
+  </Extension>
+</ExtensionList>

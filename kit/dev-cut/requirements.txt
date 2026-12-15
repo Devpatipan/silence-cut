@@ -1,0 +1,13 @@
+# Python packages the Silence Cut panel needs. Installed into .venv next to this file by
+# install.bat. Only what the panel actually imports is here — the wider Dev-Cut Kit app
+# needs more (pycapcut, requests, pillow, resvg-py), none of which the panel ever loads.
+
+# ถอดเสียงไทย (แท็บข้อความ, ซับ, ไฮไลต์) — ดึง numpy และ huggingface_hub ตามมาเอง
+faster-whisper>=1.0
+
+# แบ่งคำไทยสำหรับตัดบรรทัดซับไม่ให้ขาดกลางคำ
+pythainlp>=5.0
+
+# จับใบหน้าเพื่อจัดเฟรมคลิปแนวตั้ง (face.py) — ไฟล์ haarcascade ติดมากับแพ็กเกจนี้เอง
+# ไม่ต้องดาวน์โหลดเพิ่ม · headless เพราะไม่ต้องใช้หน้าต่างแสดงผลของ OpenCV
+opencv-python-headless>=4.9
